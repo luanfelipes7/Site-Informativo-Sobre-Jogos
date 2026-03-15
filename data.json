@@ -1,0 +1,419 @@
+[
+  {
+    "nome": "Borderlands",
+    "descricao": "É um jogo de tiro em primeira pessoa com elementos de RPG.",
+    "ano": 2009,
+    "link": "https://en.wikipedia.org/wiki/Borderlands_(video_game)",
+    "generos": [
+      "Action RPG",
+      "Tiro em primeira pessoa"
+    ],
+    "plataformas": [
+      "PlayStation 3",
+      "Xbox 360",
+      "Windows",
+      "Mac OS X"
+    ]
+  },
+  {
+    "nome": "League of Legends",
+    "descricao": "É um jogo MOBA para até cinco jogadores.",
+    "ano": 2009,
+    "link": "https://www.leagueoflegends.com/pt-br",
+    "generos": [
+      "MOBA"
+    ],
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ]
+  },
+  {
+    "nome": "The Witcher 3: Wild Hunt",
+    "descricao": "É um RPG de ação em mundo aberto, onde você joga como o bruxo Geralt de Rívia. [4, 15]",
+    "ano": 2015,
+    "link": "https://en.wikipedia.org/wiki/The_Witcher_3:_Wild_Hunt",
+    "generos": [
+      "Action RPG"
+    ],
+    "plataformas": [
+      "PlayStation 4",
+      "Xbox One",
+      "Windows",
+      "Nintendo Switch",
+      "PlayStation 5",
+      "Xbox Series X/S"
+    ]
+  },
+  {
+    "nome": "Grand Theft Auto V",
+    "descricao": "É um jogo de ação e aventura em mundo aberto com a história seguindo três criminosos. [1, 6]",
+    "ano": 2013,
+    "link": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V",
+    "generos": [
+      "Ação-aventura"
+    ],
+    "plataformas": [
+      "PlayStation 3",
+      "Xbox 360",
+      "PlayStation 4",
+      "Xbox One",
+      "Windows",
+      "PlayStation 5",
+      "Xbox Series X/S"
+    ]
+  },
+  {
+    "nome": "Minecraft",
+    "descricao": "É um jogo sandbox de sobrevivência que permite aos jogadores construir com uma variedade de blocos em um mundo 3D. [3, 5]",
+    "ano": 2011,
+    "link": "https://www.minecraft.net/",
+    "generos": [
+      "Sandbox",
+      "Sobrevivência"
+    ],
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "iOS",
+      "Android"
+    ]
+  },
+  {
+    "nome": "Red Dead Redemption 2",
+    "descricao": "É um jogo de ação e aventura com tema ocidental, que se passa em 1899. [9, 11]",
+    "ano": 2018,
+    "link": "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2",
+    "generos": [
+      "Ação-aventura"
+    ],
+    "plataformas": [
+      "PlayStation 4",
+      "Xbox One",
+      "Windows",
+      "Stadia"
+    ]
+  },
+  {
+    "nome": "The Legend of Zelda: Breath of the Wild",
+    "descricao": "É um jogo de ação e aventura em um grande mundo aberto onde os jogadores podem explorar livremente. [2, 10]",
+    "ano": 2017,
+    "link": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild",
+    "generos": [
+      "Ação-aventura"
+    ],
+    "plataformas": [
+      "Nintendo Switch",
+      "Wii U"
+    ]
+  },
+  {
+    "nome": "Cyberpunk 2077",
+    "descricao": "Um RPG de ação e aventura em mundo aberto ambientado na megalópole Night City, onde você joga como um mercenário cyberpunk.",
+    "ano": 2020,
+    "link": "https://en.wikipedia.org/wiki/Cyberpunk_2077",
+    "generos": [
+      "Action RPG"
+    ],
+    "plataformas": [
+      "PlayStation 4",
+      "Windows",
+      "Xbox One",
+      "Stadia",
+      "PlayStation 5",
+      "Xbox Series X/S"
+    ]
+  },
+  {
+    "nome": "Elden Ring",
+    "descricao": "Um RPG de ação de fantasia. Os jogadores exploram o vasto reino das Terras Intermédias para se tornarem o Lorde Prístino.",
+    "ano": 2022,
+    "link": "https://en.wikipedia.org/wiki/Elden_Ring",
+    "generos": [
+      "Action RPG"
+    ],
+    "plataformas": [
+      "PlayStation 4",
+      "PlayStation 5",
+      "Windows",
+      "Xbox One",
+      "Xbox Series X/S"
+    ]
+  },
+  {
+    "nome": "God of War",
+    "descricao": "Kratos, agora vivendo como um homem no reino dos deuses e monstros nórdicos, deve lutar para sobreviver e ensinar seu filho a fazer o mesmo.",
+    "ano": 2018,
+    "link": "https://en.wikipedia.org/wiki/God_of_War_(2018_video_game)",
+    "generos": [
+      "Ação-aventura",
+      "Hack and slash"
+    ],
+    "plataformas": [
+      "PlayStation 4",
+      "Windows"
+    ]
+  },
+  {
+    "nome": "Hades",
+    "descricao": "Um roguelike de ação no qual você desafia o deus dos mortos enquanto tenta escapar do Submundo da mitologia grega.",
+    "ano": 2020,
+    "link": "https://en.wikipedia.org/wiki/Hades_(video_game)",
+    "generos": [
+      "Roguelike",
+      "Action RPG"
+    ],
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Nintendo Switch",
+      "PlayStation 4",
+      "PlayStation 5",
+      "Xbox One",
+      "Xbox Series X/S"
+    ]
+  },
+  {
+    "nome": "Stardew Valley",
+    "descricao": "Um RPG de simulação de fazenda onde você herda a antiga fazenda de seu avô no Vale do Orvalho e começa uma nova vida.",
+    "ano": 2016,
+    "link": "https://en.wikipedia.org/wiki/Stardew_Valley",
+    "generos": [
+      "Simulação",
+      "RPG"
+    ],
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch",
+      "iOS",
+      "Android"
+    ]
+  },
+  {
+    "nome": "Among Us",
+    "descricao": "Um jogo multiplayer de dedução social onde os jogadores trabalham juntos para completar tarefas, enquanto impostores tentam eliminar a tripulação.",
+    "ano": 2018,
+    "link": "https://en.wikipedia.org/wiki/Among_Us",
+    "generos": [
+      "Social deduction"
+    ],
+    "plataformas": [
+      "Android",
+      "iOS",
+      "Windows",
+      "Nintendo Switch",
+      "PlayStation 4",
+      "PlayStation 5",
+      "Xbox One",
+      "Xbox Series X/S"
+    ]
+  },
+  {
+    "nome": "Valorant",
+    "descricao": "Um tático shooter 5v5 baseado em personagens, onde precisão e habilidades únicas se encontram.",
+    "data_criacao": "2020",
+    "link": "https://playvalorant.com/",
+    "generos": "Tiro em Primeira Pessoa, Tático, Hero Shooter",
+    "plataformas": "PC"
+  },
+  {
+    "nome": "Genshin Impact",
+    "descricao": "RPG de ação de mundo aberto com elementos gacha, ambientado no vasto mundo de Teyvat.",
+    "data_criacao": "2020",
+    "link": "https://genshin.hoyoverse.com/",
+    "generos": "RPG de Ação, Gacha, Mundo Aberto",
+    "plataformas": "PC, PlayStation 4/5, iOS, Android"
+  },
+  {
+    "nome": "Rocket League",
+    "descricao": "Futebol encontra corrida, onde jogadores usam carros turbinados para acertar uma bola gigante no gol adversário.",
+    "data_criacao": "2015",
+    "link": "https://www.rocketleague.com/",
+    "generos": "Esportes, Veicular, Arcade",
+    "plataformas": "PC, PlayStation 4/5, Xbox One/Series X/S, Nintendo Switch"
+  },
+  {
+    "nome": "Apex Legends",
+    "descricao": "Um Battle Royale de ritmo acelerado e baseado em classes, ambientado no universo de Titanfall.",
+    "data_criacao": "2019",
+    "link": "https://www.ea.com/games/apex-legends",
+    "generos": "Battle Royale, Tiro em Primeira Pessoa",
+    "plataformas": "PC, PlayStation 4/5, Xbox One/Series X/S, Nintendo Switch"
+  },
+  {
+    "nome": "Resident Evil Village",
+    "descricao": "Oitavo título principal da franquia de survival horror, seguindo Ethan Winters em uma vila gótica aterrorizante.",
+    "data_criacao": "2021",
+    "link": "https://www.residentevil.com/village/",
+    "generos": "Survival Horror, Tiro em Primeira Pessoa",
+    "plataformas": "PC, PlayStation 4/5, Xbox One/Series X/S"
+  },
+  {
+    "nome": "Final Fantasy XIV",
+    "descricao": "Um MMORPG massivo aclamado pela crítica, focado em narrativas profundas e conteúdo cooperativo.",
+    "data_criacao": "2013",
+    "link": "https://www.finalfantasyxiv.com/",
+    "generos": "MMORPG, Fantasia",
+    "plataformas": "PC, PlayStation 4/5, Mac"
+  },
+  {
+    "nome": "Monster Hunter World",
+    "descricao": "Jogo de RPG de ação onde caçadores rastreiam e abatem monstros gigantes em ecossistemas vastos.",
+    "data_criacao": "2018",
+    "link": "https://www.monsterhunter.com/world/us/",
+    "generos": "RPG de Ação, Caça, Cooperativo",
+    "plataformas": "PC, PlayStation 4, Xbox One"
+  },
+  {
+    "nome": "Doom Eternal",
+    "descricao": "Um FPS brutal e veloz, onde o Doom Slayer enfrenta hordas demoníacas na Terra e em outras dimensões.",
+    "data_criacao": "2020",
+    "link": "https://bethesda.net/en/game/doom-eternal",
+    "generos": "Tiro em Primeira Pessoa, Ação",
+    "plataformas": "PC, PlayStation 4/5, Xbox One/Series X/S, Nintendo Switch"
+  },
+  {
+    "nome": "Disco Elysium",
+    "descricao": "RPG isométrico focado em narrativa e diálogo, onde você joga como um detetive amnésico resolvendo um crime.",
+    "data_criacao": "2019",
+    "link": "https://discoelysium.com/",
+    "generos": "RPG, Narrativa, Policial",
+    "plataformas": "PC, PlayStation 4/5, Xbox One/Series X/S, Nintendo Switch"
+  },
+  {
+    "nome": "Hollow Knight",
+    "descricao": "Um Metroidvania de plataforma e aventura aclamado, ambientado no reino em ruínas de Hallownest.",
+    "data_criacao": "2017",
+    "link": "https://www.hollowknight.com/",
+    "generos": "Metroidvania, Plataforma, Ação",
+    "plataformas": "PC, PlayStation 4, Xbox One, Nintendo Switch"
+  },
+  {
+    "nome": "Celeste",
+    "descricao": "Um desafiador jogo de plataforma sobre uma garota que tenta escalar o Monte Celeste, lidando com ansiedade e autoaceitação.",
+    "data_criacao": "2018",
+    "link": "https://www.celestegame.com/",
+    "generos": "Plataforma, Indie",
+    "plataformas": "PC, PlayStation 4, Xbox One, Nintendo Switch"
+  },
+  {
+    "nome": "Death Stranding",
+    "descricao": "Jogo de ação e exploração pós-apocalíptico de Hideo Kojima, onde o objetivo é reconectar uma América fragmentada.",
+    "data_criacao": "2019",
+    "link": "https://www.kojimaproductions.jp/en/death-stranding",
+    "generos": "Ação, Mundo Aberto, Simulador de Caminhada",
+    "plataformas": "PlayStation 4/5, PC"
+  },
+  {
+    "nome": "Control",
+    "descricao": "Ação e aventura em terceira pessoa com foco em poderes paranormais, ambientado em um escritório governamental secreto.",
+    "data_criacao": "2019",
+    "link": "https://www.remedygames.com/games/control/",
+    "generos": "Ação-Aventura, Tiro em Terceira Pessoa",
+    "plataformas": "PC, PlayStation 4/5, Xbox One/Series X/S, Nintendo Switch (Cloud)"
+  },
+  {
+    "nome": "Sea of Thieves",
+    "descricao": "Um jogo de aventura multiplayer de piratas de mundo compartilhado, focado em exploração e combate naval.",
+    "data_criacao": "2018",
+    "link": "https://www.seaofthieves.com/",
+    "generos": "Aventura, Mundo Compartilhado, Piratas",
+    "plataformas": "PC, Xbox One/Series X/S"
+  },
+  {
+    "nome": "Ghost of Tsushima",
+    "descricao": "Ação e aventura em mundo aberto ambientado durante a invasão mongol no Japão, com ênfase no combate samurai.",
+    "data_criacao": "2020",
+    "link": "https://www.suckerpunch.com/game/ghost-of-tsushima/",
+    "generos": "Ação-Aventura, Mundo Aberto, Stealth",
+    "plataformas": "PlayStation 4/5"
+  },
+  {
+    "nome": "Persona 5 Royal",
+    "descricao": "JRPG estiloso com combate baseado em turnos e simulação social, seguindo os Phantom Thieves de Tóquio.",
+    "data_criacao": "2019",
+    "link": "https://atlus.com/persona5r/",
+    "generos": "JRPG, Simulação Social, Turnos",
+    "plataformas": "PlayStation 4/5, Xbox One/Series X/S, PC, Nintendo Switch"
+  },
+  {
+    "nome": "Super Mario Odyssey",
+    "descricao": "Um sandbox de plataforma 3D aclamado, onde Mario viaja pelo mundo para resgatar Peach usando o chapéu Cappy.",
+    "data_criacao": "2017",
+    "link": "https://supermario.nintendo.com/en/games/super-mario-odyssey/",
+    "generos": "Plataforma 3D, Aventura",
+    "plataformas": "Nintendo Switch"
+  },
+  {
+    "nome": "Animal Crossing: New Horizons",
+    "descricao": "Simulador de vida relaxante onde o jogador constrói sua própria ilha deserta.",
+    "data_criacao": "2020",
+    "link": "https://www.nintendo.com/games/detail/animal-crossing-new-horizons-switch/",
+    "generos": "Simulação de Vida, Social",
+    "plataformas": "Nintendo Switch"
+  },
+  {
+    "nome": "Overwatch 2",
+    "descricao": "Hero shooter 5v5 focado em objetivos, com uma grande variedade de heróis e habilidades.",
+    "data_criacao": "2022",
+    "link": "https://playoverwatch.com/",
+    "generos": "Hero Shooter, Tiro em Primeira Pessoa",
+    "plataformas": "PC, PlayStation 4/5, Xbox One/Series X/S, Nintendo Switch"
+  },
+  {
+    "nome": "Baldur's Gate 3",
+    "descricao": "Um RPG tático massivo baseado nas regras de Dungeons & Dragons, com escolhas de ramificação complexas.",
+    "data_criacao": "2023",
+    "link": "https://baldursgate3.game/",
+    "generos": "CRPG, Tático, Fantasia",
+    "plataformas": "PC, PlayStation 5, Mac, Xbox Series X/S"
+  },
+  {
+    "nome": "Starfield",
+    "descricao": "RPG de ficção científica de mundo aberto da Bethesda, onde o jogador explora mais de 1000 planetas.",
+    "data_criacao": "2023",
+    "link": "https://bethesda.net/en/game/starfield",
+    "generos": "RPG, Ficção Científica, Mundo Aberto",
+    "plataformas": "PC, Xbox Series X/S"
+  },
+  {
+    "nome": "Diablo IV",
+    "descricao": "Um RPG de Ação (ARPG) com foco em saques e combate sombrio, ambientado no mundo de Santuário.",
+    "data_criacao": "2023",
+    "link": "https://diablo4.blizzard.com/",
+    "generos": "ARPG, Dungeon Crawler, Fantasia Sombria",
+    "plataformas": "PC, PlayStation 4/5, Xbox One/Series X/S"
+  },
+  {
+    "nome": "Forza Horizon 5",
+    "descricao": "Jogo de corrida de mundo aberto ambientado em um vibrante México, conhecido por seus visuais e jogabilidade arcade.",
+    "data_criacao": "2021",
+    "link": "https://forzamotorsport.net/en-us/games/forza-horizon-5",
+    "generos": "Corrida, Mundo Aberto, Arcade",
+    "plataformas": "PC, Xbox One/Series X/S"
+  },
+  {
+    "nome": "Slay the Spire",
+    "descricao": "Um popular jogo de construção de baralho (deck-builder) com elementos Roguelike, onde o jogador escala uma torre.",
+    "data_criacao": "2019",
+    "link": "https://www.megacrit.com/stc",
+    "generos": "Roguelike, Construção de Baralho, Estratégia",
+    "plataformas": "PC, PlayStation 4, Xbox One, Nintendo Switch, iOS, Android"
+  },
+  {
+    "nome": "Dota 2",
+    "descricao": "Um MOBA (Multiplayer Online Battle Arena) 5v5 altamente competitivo, focado em estratégia e controle de recursos.",
+    "data_criacao": "2013",
+    "link": "https://www.dota2.com/",
+    "generos": "MOBA, Estratégia em Tempo Real",
+    "plataformas": "PC, Mac"
+  }
+]
